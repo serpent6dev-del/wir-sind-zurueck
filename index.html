@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<title>Wir sind zurück!</title>
+<meta name="description" content="A free tactics game about the Eastern Front in 1941, as an alternate history. In the browser, on Windows and on Android.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://serpent6dev-del.github.io/wir-sind-zurueck/">
+<meta property="og:title" content="Wir sind zurück!">
+<meta property="og:description" content="A free tactics game about the Eastern Front in 1941, as an alternate history.">
+<meta property="og:image" content="https://serpent6dev-del.github.io/wir-sind-zurueck/pictures/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="play/icons/icon-192.png">
+<style>
+:root{--bg:#0f120c;--field:#191d13;--ink:#ece6cf;--soft:#b5b096;--brass:#d8b45a;--line:#3a3d2a;--blue:#3f82d0;color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Bahnschrift,"DIN Alternate","Roboto Condensed","Segoe UI",system-ui,sans-serif}
+a{color:var(--brass)}
+:focus-visible{outline:3px solid var(--brass);outline-offset:3px}
+h1,h2,h3{line-height:1.08;margin:0;text-wrap:balance}
+.in{max-width:1160px;margin:0 auto;padding:0 20px}
+.hero{position:relative;min-height:min(86vh,800px);display:flex;flex-direction:column;background:#1a120b url(pictures/tiger.webp) 60% 42%/cover no-repeat}
+.hero::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(12,9,6,.55),transparent 30%,rgba(12,9,6,.15) 45%,var(--bg) 98%)}
+.hero>*{position:relative}
+.say{margin-top:auto;width:100%;padding-bottom:34px}
+h1{font-size:clamp(38px,7.2vw,78px);font-weight:700;max-width:12ch;text-shadow:0 2px 18px rgba(0,0,0,.65)}
+.say p{max-width:54ch;font-size:19px;margin:14px 0 22px;text-shadow:0 1px 10px rgba(0,0,0,.9)}
+.go{display:flex;flex-wrap:wrap;gap:12px}
+.go a{display:flex;flex-direction:column;justify-content:center;min-height:62px;padding:9px 24px;color:var(--ink);background:rgba(25,29,19,.94);border:1px solid #5a5a3c;border-radius:3px;text-decoration:none;font-weight:700;font-size:19px;line-height:1.25}
+.go a small{font-weight:400;font-size:14px;color:var(--soft)}
+.go a.main{background:var(--brass);border-color:var(--brass);color:#15160c}
+.go a.main small{color:#3b3417}
+.go a:hover{filter:brightness(1.12)}
+.beta{background:#4a3414;padding:15px 0}
+.beta p{margin:0;max-width:100ch}
+.beta a{color:#fff}
+.shots{padding:64px 0 10px;display:grid;gap:60px}
+.shot{display:grid;grid-template-columns:minmax(0,1.9fr) minmax(0,1fr);gap:32px;align-items:center}
+.shot:nth-child(even){grid-template-columns:minmax(0,1fr) minmax(0,1.9fr)}
+.shot:nth-child(even) img{order:2}
+.shot img{width:100%;height:auto;display:block;border:1px solid var(--line)}
+h2{font-size:clamp(27px,3.4vw,40px);margin-bottom:12px}
+.shot p{margin:0;color:var(--soft)}
+.how{background:var(--field);margin-top:64px;padding:54px 0 58px}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:34px;margin-top:22px}
+h3{font-size:21px;color:var(--brass);margin-bottom:8px}
+.cols p{margin:0 0 10px}
+.yr{white-space:nowrap}
+footer{padding:34px 0 48px;color:var(--soft);font-size:15px}
+footer p{margin:0 0 8px}
+@media(max-width:760px){.shot,.shot:nth-child(even){grid-template-columns:minmax(0,1fr);gap:16px}.shot:nth-child(even) img{order:0}.go a{flex:1 1 100%}.hero{min-height:88vh;background-position:68% 0;background-size:auto 72%;background-color:#0f120c}.hero::before{background:linear-gradient(180deg,rgba(12,9,6,.45),transparent 25%,var(--bg) 70%)}}
+@media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="in say">
+    <h1>Wir sind zurück!</h1>
+    <p>A free tactics game about the Eastern Front in 1941, as an alternate history. Lead three campaigns with Army Group North, Centre and South, and two large operations.</p>
+    <nav class="go">
+      <a class="main" href="play/">Play in the browser<small>No installation</small></a>
+      <a href="https://github.com/serpent6dev-del/wir-sind-zurueck/releases/latest/download/WirSindZurueck.exe">Windows<small>2.4 MB · Windows 10, 11</small></a>
+      <a href="https://github.com/serpent6dev-del/wir-sind-zurueck/releases/latest/download/WirSindZurueck.apk">Android<small>0.8 MB · phone and tablet</small></a>
+    </nav>
+  </div>
+</header>
+<main>
+  <section class="beta"><div class="in">
+    <p><b>This is a beta version.</b> Some missions can be too easy or too hard. If you find an error, write to: <a href="mailto:serpent6dev@gmail.com">serpent6dev@gmail.com</a></p>
+  </div></section>
+  <div class="in shots">
+    <section class="shot"><img src="pictures/smolensk.webp" width="1280" height="720" alt="The battle in the streets of Smolensk">
+      <div><h2>Infantry, tanks and guns together</h2>
+      <p>Tanks need infantry in a town, and howitzers need an observer. Bring fuel and ammunition forward, or the attack stops.</p></div></section>
+    <section class="shot"><img src="pictures/order.webp" width="1280" height="720" alt="The operation order for Smolensk">
+      <div><h2>Each mission starts with an order</h2>
+      <p>Read the situation, the enemy, the mission and the intent. Each place in the order is on the map.</p></div></section>
+    <section class="shot"><img src="pictures/mozhaisk.webp" width="1280" height="720" alt="The attack on the Mozhaisk line in the snow">
+      <div><h2>From the border into the winter</h2>
+      <p>The campaigns start on 22 June 1941. After each battle, a review shows what went well and what did not.</p></div></section>
+  </div>
+  <section class="how"><div class="in">
+    <h2>Installation</h2>
+    <div class="cols">
+      <div><h3>Windows</h3>
+        <p>Download the file and double-click it. Windows warns about an unknown publisher, because the file has no paid signature. Select “More info” and “Run anyway”.</p></div>
+      <div><h3>Android</h3>
+        <p>Download the file and open it. Android asks for permission to install an app from this source. Hold the device sideways when you play.</p></div>
+      <div><h3>iPhone, Mac, Linux</h3>
+        <p>Play in the browser. The game has not been tested on these devices yet.</p></div>
+      <div><h3>Your data</h3>
+        <p>There is no account and no advertisement. The game sends nothing. It keeps your progress on your device only.</p></div>
+    </div>
+  </div></section>
+</main>
+<footer><div class="in">
+  <p>Version 2026-12-07 · <a href="https://github.com/serpent6dev-del/wir-sind-zurueck/releases">All files</a> · <a href="LICENCES.txt">Licences</a></p>
+</div></footer>
+</body>
+</html>
